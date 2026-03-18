@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<!-- Define que o documento é HTML5 -->
+
+<html lang="pt-br">
+<!-- Define idioma da página (importante para acessibilidade e SEO) -->
+
+<head>
+
+    <meta charset="UTF-8">
+    <!-- Permite usar acentos e caracteres especiais -->
+
+    <title>Yu-Gi-Oh Card Explorer</title>
+    <!-- Título da aba do navegador -->
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Importa o arquivo de estilos CSS -->
+
+</head>
+
+<body>
+
+    <!-- =========================
+         HEADER (TOPO DA PÁGINA)
+    ========================== -->
+    <div class="header">
+
+        <!-- Logo do projeto -->
+        <img src="logo.png" class="logo-img">
+
+        <!-- Área de controles (busca + filtro) -->
+        <div class="menu-controls">
+
+            <!-- Campo de busca -->
+            <input type="text" id="search" placeholder="Buscar carta...">
+
+            <!-- Dropdown de arquétipos -->
+            <select id="archetype">
+                <option value="">Arquétipos</option>
+            </select>
+
+        </div>
+
+    </div>
+
+    <!-- Mensagens de status (carregando, erro, etc) -->
+    <p id="status"></p>
+
+    <!-- =========================
+         LISTA DE CARTAS
+    ========================== -->
+    <div id="list"></div>
+    <!-- Aqui o JavaScript insere as cartas dinamicamente -->
+
+    <!-- Botão para carregar mais cartas (paginação) -->
+    <button id="loadMore">Carregar mais cartas</button>
+
+    <!-- =========================
+         MODAL (DETALHE DA CARTA)
+    ========================== -->
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <!-- Botão de fechar -->
+            <span id="closeModal">✖</span>
+
+            <div class="modal-body">
+
+                <!-- Lado esquerdo (imagem + nome) -->
+                <div class="modal-card">
+
+                    <!-- Nome da carta -->
+                    <h2 id="modalName"></h2>
+
+                    <!-- Imagem da carta -->
+                    <img id="modalImg">
+
+                </div>
+
+                <!-- Lado direito (informações) -->
+                <div class="modal-info">
+
+                    <p id="modalType"></p>
+                    <p id="modalAttr"></p>
+                    <p id="modalAtk"></p>
+                    <p id="modalDef"></p>
+
+                    <!-- Descrição da carta -->
+                    <div class="desc-box" id="modalDesc"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Importa o JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

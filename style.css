@@ -1,0 +1,185 @@
+/* =========================
+   ESTILO GLOBAL DA PÁGINA
+========================= */
+body {
+  background: #020617; /* Cor de fundo escura (tema Yu-Gi-Oh) */
+  color: white; /* Texto branco */
+  font-family: Arial; /* Fonte padrão */
+  padding: 20px; /* Espaçamento interno da página */
+}
+
+h1 {
+  text-align: center; /* Centraliza títulos */
+}
+
+/* =========================
+   GRID DE CARTAS
+========================= */
+#list {
+  display: grid; /* Usa grid layout */
+  grid-template-columns: repeat(5, 150px); 
+  /* 5 colunas fixas com largura de 150px */
+
+  justify-content: center; /* Centraliza o grid */
+  gap: 40px; /* Espaço entre as cartas */
+  margin-top: 20px; /* Espaço acima da lista */
+}
+
+/* =========================
+   CARTAS (IMAGEM)
+========================= */
+.card img {
+  width: 180px; /* Tamanho da carta */
+  border-radius: 6px; /* Cantos arredondados */
+  cursor: pointer; /* Muda cursor ao passar mouse */
+  transition: 0.2s; /* Animação suave */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6); /* Sombra */
+}
+
+/* Efeito ao passar o mouse */
+.card:hover img {
+  transform: scale(1.1); /* Aumenta levemente a carta */
+}
+
+/* =========================
+   MODAL (FUNDO ESCURO)
+========================= */
+.modal {
+  position: fixed; /* Fica fixo na tela */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0,0,0,0.9); /* Fundo escuro transparente */
+
+  display: none; /* Começa escondido */
+  justify-content: center; /* Centraliza conteúdo */
+  align-items: center;
+}
+
+/* =========================
+   CAIXA DO MODAL
+========================= */
+.modal-content {
+  background: #020617; /* Fundo igual ao tema */
+  padding: 25px; /* Espaçamento interno */
+  border-radius: 12px; /* Bordas arredondadas */
+  width: 800px; /* Largura fixa */
+}
+
+/* Layout interno do modal */
+.modal-body {
+  display: flex; /* Coloca lado a lado */
+  gap: 30px; /* Espaço entre imagem e texto */
+}
+
+/* Imagem da carta no modal */
+.modal-card img {
+  width: 260px; /* Maior para destaque */
+}
+
+/* Área de informações */
+.modal-info {
+  max-height: 400px; /* Limita altura */
+  overflow-y: auto; /* Scroll se passar do limite */
+}
+
+/* Caixa da descrição */
+.desc-box {
+  background: #0f172a; /* Fundo levemente diferente */
+  padding: 10px;
+  border-radius: 8px;
+}
+
+/* Botão de fechar (X) */
+#closeModal {
+  cursor: pointer;
+  float: right; /* Fica no canto superior direito */
+}
+
+/* =========================
+   MENU (NÃO UTILIZADO - PODE REMOVER SE QUISER)
+========================= */
+.top-menu {
+  background: #020617;
+  border-bottom: 1px solid #1e293b;
+  padding: 20px;
+  margin-bottom: 30px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+}
+
+/* Texto de logo (não usado atualmente) */
+.logo {
+  font-size: 28px;
+  color: #60a5fa;
+}
+
+/* =========================
+   INPUT E SELECT
+========================= */
+#search {
+  width: 280px;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #0f172a;
+  color: white;
+}
+
+#archetype {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #0f172a;
+  color: white;
+}
+
+/* =========================
+   HEADER
+========================= */
+.header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Logo do Yu-Gi-Oh */
+.logo-img {
+  width: 420px;
+  margin-bottom: 20px;
+
+  /* Efeito de brilho vermelho */
+  filter: drop-shadow(0 0 15px rgba(255,0,0,0.6));
+}
+
+/* Área de busca + filtro */
+.menu-controls {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* =========================
+   BOTÃO "CARREGAR MAIS"
+========================= */
+#loadMore {
+  display: block;
+  margin: 30px auto; /* Centraliza botão */
+  padding: 12px 25px;
+  background: #1e293b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Hover do botão */
+#loadMore:hover {
+  background: #334155;
+}
